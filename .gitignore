@@ -1,0 +1,12 @@
+target/
+*.class
+.idea/
+.project
+.classpath
+.settings/
+.vscode/
+data/warehouse/
+*.mv.db
+*.trace.db
+.DS_Store
+bin/

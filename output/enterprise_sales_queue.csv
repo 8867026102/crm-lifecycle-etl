@@ -1,0 +1,8 @@
+lead_id,email,company,score,lifecycle_stage,team,priority,reason
+L0078,isha.das@zen-works-71.example.com,Zen Works 71,71,SQL,Enterprise Sales,P1,Lead score is 71 or CRM status is Qualified
+L0094,zara.sharma@nova-logistics-61.example.com,Nova Logistics 61,79,SQL,Enterprise Sales,P1,Lead score is 79 or CRM status is Qualified
+L0109,maya.iyer@nova-works-94.example.com,Nova Works 94,67,SQL,Enterprise Sales,P1,Lead score is 67 or CRM status is Qualified
+L0153,omar.walker@bright-works-89.example.com,Bright Works 89,73,SQL,Enterprise Sales,P1,Lead score is 73 or CRM status is Qualified
+L0178,dev.iyer@cedar-finance-12.example.com,Cedar Finance 12,78,SQL,Enterprise Sales,P1,Lead score is 78 or CRM status is Qualified
+L0217,aarav.mehta@nova-works-63.example.com,Nova Works 63,77,Opportunity,Enterprise Sales,P1,Open opportunity exists in the CRM
+L0226,isha.kapoor@nova-mobility-85.example.com,Nova Mobility 85,66,Opportunity,Enterprise Sales,P1,Open opportunity exists in the CRM

@@ -1,0 +1,8 @@
+lead_id,email,company,score,lifecycle_stage,team,priority,reason
+L0037,kabir.roy@pioneer-logistics-58.example.com,Pioneer Logistics 58,21,At-Risk Customer,Service,P1,High-severity open support ticket requires service attention
+L0118,isha.kapoor@pioneer-finance-91.example.com,Pioneer Finance 91,14,At-Risk Customer,Service,P1,High-severity open support ticket requires service attention
+L0123,dev.patel@north-finance-65.example.com,North Finance 65,9,At-Risk Customer,Service,P1,High-severity open support ticket requires service attention
+L0133,rohan.brown@cedar-studio-72.example.com,Cedar Studio 72,9,At-Risk Customer,Service,P1,High-severity open support ticket requires service attention
+L0139,emma.singh@apex-foods-36.example.com,Apex Foods 36,11,At-Risk Customer,Service,P1,High-severity open support ticket requires service attention
+L0175,nina.mehta@summit-labs-79.example.com,Summit Labs 79,12,At-Risk Customer,Service,P1,High-severity open support ticket requires service attention
+L0228,hana.khan@apex-health-48.example.com,Apex Health 48,13,At-Risk Customer,Service,P1,High-severity open support ticket requires service attention

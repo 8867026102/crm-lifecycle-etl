@@ -1,0 +1,30 @@
+lead_id,email,company,score,lifecycle_stage,team,priority,reason
+L0007,nina.fox@north-works-54.example.com,North Works 54,13,Dormant,Reactivation,P3,No customer or active opportunity and lead record is older than 90 days
+L0008,arjun.silva@zen-finance-97.example.com,Zen Finance 97,1,Dormant,Reactivation,P3,No customer or active opportunity and lead record is older than 90 days
+L0010,rohan.costa@pioneer-studio-78.example.com,Pioneer Studio 78,2,Dormant,Reactivation,P3,No customer or active opportunity and lead record is older than 90 days
+L0034,sofia.iyer@zen-works-68.example.com,Zen Works 68,16,Disqualified,Reactivation,P3,CRM status is Disqualified; retain for future requalification only
+L0035,liam.muller@zen-foods-74.example.com,Zen Foods 74,25,Dormant,Reactivation,P3,No customer or active opportunity and lead record is older than 90 days
+L0044,maya.muller@nova-health-48.example.com,Nova Health 48,25,Dormant,Reactivation,P3,No customer or active opportunity and lead record is older than 90 days
+L0054,emma.kapoor@zen-works-95.example.com,Zen Works 95,3,Dormant,Reactivation,P3,No customer or active opportunity and lead record is older than 90 days
+L0070,rohan.muller@apex-health-12.example.com,Apex Health 12,22,Dormant,Reactivation,P3,No customer or active opportunity and lead record is older than 90 days
+L0077,omar.das@zen-logistics-46.example.com,Zen Logistics 46,3,Dormant,Reactivation,P3,No customer or active opportunity and lead record is older than 90 days
+L0084,noah.lee@zen-foods-47.example.com,Zen Foods 47,5,Dormant,Reactivation,P3,No customer or active opportunity and lead record is older than 90 days
+L0087,sofia.roy@north-retail-95.example.com,North Retail 95,6,Disqualified,Reactivation,P3,CRM status is Disqualified; retain for future requalification only
+L0090,rohan.smith@zen-mobility-8.example.com,Zen Mobility 8,1,Dormant,Reactivation,P3,No customer or active opportunity and lead record is older than 90 days
+L0096,rohan.roy@north-finance-39.example.com,North Finance 39,29,Dormant,Reactivation,P3,No customer or active opportunity and lead record is older than 90 days
+L0097,liam.muller@orbit-logistics-34.example.com,Orbit Logistics 34,4,Disqualified,Reactivation,P3,CRM status is Disqualified; retain for future requalification only
+L0099,priya.mehta@north-logistics-51.example.com,North Logistics 51,16,Disqualified,Reactivation,P3,CRM status is Disqualified; retain for future requalification only
+L0115,sofia.walker@blue-health-52.example.com,Blue Health 52,2,Dormant,Reactivation,P3,No customer or active opportunity and lead record is older than 90 days
+L0128,ethan.kapoor@apex-foods-61.example.com,Apex Foods 61,1,Dormant,Reactivation,P3,No customer or active opportunity and lead record is older than 90 days
+L0151,dev.nguyen@pioneer-studio-54.example.com,Pioneer Studio 54,17,Disqualified,Reactivation,P3,CRM status is Disqualified; retain for future requalification only
+L0164,olivia.khan@cedar-foods-42.example.com,Cedar Foods 42,2,Dormant,Reactivation,P3,No customer or active opportunity and lead record is older than 90 days
+L0171,maya.kapoor@nova-mobility-93.example.com,Nova Mobility 93,1,Dormant,Reactivation,P3,No customer or active opportunity and lead record is older than 90 days
+L0194,zara.roy@bright-mobility-1.example.com,Bright Mobility 1,2,Dormant,Reactivation,P3,No customer or active opportunity and lead record is older than 90 days
+L0199,isha.fox@bright-studio-37.example.com,Bright Studio 37,16,Disqualified,Reactivation,P3,CRM status is Disqualified; retain for future requalification only
+L0201,liam.kapoor@cedar-retail-63.example.com,Cedar Retail 63,16,Disqualified,Reactivation,P3,CRM status is Disqualified; retain for future requalification only
+L0202,emma.costa@bright-mobility-77.example.com,Bright Mobility 77,1,Dormant,Reactivation,P3,No customer or active opportunity and lead record is older than 90 days
+L0210,emma.brown@north-works-87.example.com,North Works 87,17,Disqualified,Reactivation,P3,CRM status is Disqualified; retain for future requalification only
+L0215,dev.garcia@zen-finance-35.example.com,Zen Finance 35,10,Disqualified,Reactivation,P3,CRM status is Disqualified; retain for future requalification only
+L0216,nina.brown@orbit-systems-82.example.com,Orbit Systems 82,21,Disqualified,Reactivation,P3,CRM status is Disqualified; retain for future requalification only
+L0230,kabir.das@zen-systems-44.example.com,Zen Systems 44,6,Disqualified,Reactivation,P3,CRM status is Disqualified; retain for future requalification only
+L0237,emma.sharma@summit-works-44.example.com,Summit Works 44,2,Dormant,Reactivation,P3,No customer or active opportunity and lead record is older than 90 days

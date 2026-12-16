@@ -1,0 +1,8 @@
+lead_id,email,company,score,lifecycle_stage,team,priority,reason
+L0025,zara.walker@zen-labs-30.example.com,Zen Labs 30,2,Lost,Win-back,P3,CRM status is Lost; eligible for a later win-back campaign
+L0061,emma.singh@cedar-works-49.example.com,Cedar Works 49,3,Lost,Win-back,P3,CRM status is Lost; eligible for a later win-back campaign
+L0072,hana.fox@summit-works-14.example.com,Summit Works 14,7,Lost,Win-back,P3,CRM status is Lost; eligible for a later win-back campaign
+L0110,maya.garcia@blue-logistics-89.example.com,Blue Logistics 89,16,Lost,Win-back,P3,CRM status is Lost; eligible for a later win-back campaign
+L0134,hana.patel@bright-works-57.example.com,Bright Works 57,21,Lost,Win-back,P3,CRM status is Lost; eligible for a later win-back campaign
+L0183,emma.fox@nova-finance-35.example.com,Nova Finance 35,17,Lost,Win-back,P3,CRM status is Lost; eligible for a later win-back campaign
+L0221,noah.rossi@bright-mobility-42.example.com,Bright Mobility 42,1,Lost,Win-back,P3,CRM status is Lost; eligible for a later win-back campaign

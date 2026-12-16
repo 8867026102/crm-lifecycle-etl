@@ -1,0 +1,257 @@
+[
+    {
+        "Endpoint":  "api/health",
+        "Status":  "PASS",
+        "Response":  {
+                         "service":  "crm-lifecycle-etl",
+                         "port":  8086,
+                         "status":  "UP"
+                     }
+    },
+    {
+        "Endpoint":  "api/analytics/stages",
+        "Status":  "PASS",
+        "Response":  {
+                         "value":  [
+                                       {
+                                           "LIFECYCLE_STAGE":  "Active Customer",
+                                           "LEAD_COUNT":  46
+                                       },
+                                       {
+                                           "LIFECYCLE_STAGE":  "At-Risk Customer",
+                                           "LEAD_COUNT":  7
+                                       },
+                                       {
+                                           "LIFECYCLE_STAGE":  "Disqualified",
+                                           "LEAD_COUNT":  11
+                                       },
+                                       {
+                                           "LIFECYCLE_STAGE":  "Dormant",
+                                           "LEAD_COUNT":  18
+                                       },
+                                       {
+                                           "LIFECYCLE_STAGE":  "Lost",
+                                           "LEAD_COUNT":  7
+                                       },
+                                       {
+                                           "LIFECYCLE_STAGE":  "MQL",
+                                           "LEAD_COUNT":  23
+                                       },
+                                       {
+                                           "LIFECYCLE_STAGE":  "Opportunity",
+                                           "LEAD_COUNT":  23
+                                       },
+                                       {
+                                           "LIFECYCLE_STAGE":  "Renewal Due",
+                                           "LEAD_COUNT":  9
+                                       },
+                                       {
+                                           "LIFECYCLE_STAGE":  "SQL",
+                                           "LEAD_COUNT":  26
+                                       },
+                                       {
+                                           "LIFECYCLE_STAGE":  "Subscriber",
+                                           "LEAD_COUNT":  70
+                                       }
+                                   ],
+                         "Count":  10
+                     }
+    },
+    {
+        "Endpoint":  "api/analytics/workload",
+        "Status":  "PASS",
+        "Response":  {
+                         "value":  [
+                                       {
+                                           "ASSIGNED_TEAM":  "Account Management",
+                                           "PRIORITY":  "P3",
+                                           "LEAD_COUNT":  46
+                                       },
+                                       {
+                                           "ASSIGNED_TEAM":  "Enterprise Sales",
+                                           "PRIORITY":  "P1",
+                                           "LEAD_COUNT":  7
+                                       },
+                                       {
+                                           "ASSIGNED_TEAM":  "Inside Sales",
+                                           "PRIORITY":  "P1",
+                                           "LEAD_COUNT":  38
+                                       },
+                                       {
+                                           "ASSIGNED_TEAM":  "Inside Sales",
+                                           "PRIORITY":  "P2",
+                                           "LEAD_COUNT":  27
+                                       },
+                                       {
+                                           "ASSIGNED_TEAM":  "Marketing Nurture",
+                                           "PRIORITY":  "P3",
+                                           "LEAD_COUNT":  70
+                                       },
+                                       {
+                                           "ASSIGNED_TEAM":  "Reactivation",
+                                           "PRIORITY":  "P3",
+                                           "LEAD_COUNT":  29
+                                       },
+                                       {
+                                           "ASSIGNED_TEAM":  "Renewals",
+                                           "PRIORITY":  "P1",
+                                           "LEAD_COUNT":  5
+                                       },
+                                       {
+                                           "ASSIGNED_TEAM":  "Renewals",
+                                           "PRIORITY":  "P2",
+                                           "LEAD_COUNT":  4
+                                       },
+                                       {
+                                           "ASSIGNED_TEAM":  "Service",
+                                           "PRIORITY":  "P1",
+                                           "LEAD_COUNT":  7
+                                       },
+                                       {
+                                           "ASSIGNED_TEAM":  "Win-back",
+                                           "PRIORITY":  "P3",
+                                           "LEAD_COUNT":  7
+                                       }
+                                   ],
+                         "Count":  10
+                     }
+    },
+    {
+        "Endpoint":  "api/analytics/renewal-value",
+        "Status":  "PASS",
+        "Response":  {
+                         "value":  [
+                                       {
+                                           "RENEWAL_WINDOW_VALUE":  423000.00
+                                       }
+                                   ],
+                         "Count":  1
+                     }
+    },
+    {
+        "Endpoint":  "api/analytics/source-performance",
+        "Status":  "PASS",
+        "Response":  {
+                         "value":  [
+                                       {
+                                           "SOURCE":  "Paid Search",
+                                           "TOTAL_LEADS":  34,
+                                           "SQL_OR_BETTER":  19,
+                                           "SHARE_PCT":  55.88
+                                       },
+                                       {
+                                           "SOURCE":  "Trade Show",
+                                           "TOTAL_LEADS":  30,
+                                           "SQL_OR_BETTER":  16,
+                                           "SHARE_PCT":  53.33
+                                       },
+                                       {
+                                           "SOURCE":  "Referral",
+                                           "TOTAL_LEADS":  34,
+                                           "SQL_OR_BETTER":  17,
+                                           "SHARE_PCT":  50.00
+                                       },
+                                       {
+                                           "SOURCE":  "Website",
+                                           "TOTAL_LEADS":  40,
+                                           "SQL_OR_BETTER":  19,
+                                           "SHARE_PCT":  47.50
+                                       },
+                                       {
+                                           "SOURCE":  "Webinar",
+                                           "TOTAL_LEADS":  34,
+                                           "SQL_OR_BETTER":  15,
+                                           "SHARE_PCT":  44.12
+                                       },
+                                       {
+                                           "SOURCE":  "Outbound",
+                                           "TOTAL_LEADS":  32,
+                                           "SQL_OR_BETTER":  12,
+                                           "SHARE_PCT":  37.50
+                                       },
+                                       {
+                                           "SOURCE":  "Partner",
+                                           "TOTAL_LEADS":  36,
+                                           "SQL_OR_BETTER":  13,
+                                           "SHARE_PCT":  36.11
+                                       }
+                                   ],
+                         "Count":  7
+                     }
+    },
+    {
+        "Endpoint":  "api/analytics/high-severity-customers",
+        "Status":  "PASS",
+        "Response":  {
+                         "value":  [
+                                       {
+                                           "LEAD_ID":  "L0118",
+                                           "COMPANY":  "Pioneer Finance 91",
+                                           "EMAIL":  "isha.kapoor@pioneer-finance-91.example.com",
+                                           "CUSTOMER_VALUE":  120000.00,
+                                           "HIGH_OPEN_TICKETS":  1
+                                       },
+                                       {
+                                           "LEAD_ID":  "L0139",
+                                           "COMPANY":  "Apex Foods 36",
+                                           "EMAIL":  "emma.singh@apex-foods-36.example.com",
+                                           "CUSTOMER_VALUE":  60000.00,
+                                           "HIGH_OPEN_TICKETS":  1
+                                       },
+                                       {
+                                           "LEAD_ID":  "L0175",
+                                           "COMPANY":  "Summit Labs 79",
+                                           "EMAIL":  "nina.mehta@summit-labs-79.example.com",
+                                           "CUSTOMER_VALUE":  60000.00,
+                                           "HIGH_OPEN_TICKETS":  1
+                                       },
+                                       {
+                                           "LEAD_ID":  "L0228",
+                                           "COMPANY":  "Apex Health 48",
+                                           "EMAIL":  "hana.khan@apex-health-48.example.com",
+                                           "CUSTOMER_VALUE":  24000.00,
+                                           "HIGH_OPEN_TICKETS":  1
+                                       },
+                                       {
+                                           "LEAD_ID":  "L0133",
+                                           "COMPANY":  "Cedar Studio 72",
+                                           "EMAIL":  "rohan.brown@cedar-studio-72.example.com",
+                                           "CUSTOMER_VALUE":  12000.00,
+                                           "HIGH_OPEN_TICKETS":  1
+                                       },
+                                       {
+                                           "LEAD_ID":  "L0037",
+                                           "COMPANY":  "Pioneer Logistics 58",
+                                           "EMAIL":  "kabir.roy@pioneer-logistics-58.example.com",
+                                           "CUSTOMER_VALUE":  5000.00,
+                                           "HIGH_OPEN_TICKETS":  1
+                                       },
+                                       {
+                                           "LEAD_ID":  "L0123",
+                                           "COMPANY":  "North Finance 65",
+                                           "EMAIL":  "dev.patel@north-finance-65.example.com",
+                                           "CUSTOMER_VALUE":  5000.00,
+                                           "HIGH_OPEN_TICKETS":  1
+                                       }
+                                   ],
+                         "Count":  7
+                     }
+    },
+    {
+        "Endpoint":  "api/analytics/warehouse-counts",
+        "Status":  "PASS",
+        "Response":  {
+                         "value":  [
+                                       {
+                                           "LEADS":  240,
+                                           "ACTIVITIES":  942,
+                                           "OPPORTUNITIES":  99,
+                                           "ORDERS":  66,
+                                           "TICKETS":  81,
+                                           "QUARANTINED":  43
+                                       }
+                                   ],
+                         "Count":  1
+                     }
+    }
+]

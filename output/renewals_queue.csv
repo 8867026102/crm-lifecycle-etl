@@ -1,0 +1,10 @@
+lead_id,email,company,score,lifecycle_stage,team,priority,reason
+L0019,lucas.khan@north-logistics-22.example.com,North Logistics 22,6,Renewal Due,Renewals,P2,Existing customer contract ends within 39 days
+L0021,aarav.silva@orbit-foods-7.example.com,Orbit Foods 7,10,Renewal Due,Renewals,P2,Existing customer contract ends within 49 days
+L0031,chloe.kapoor@zen-health-58.example.com,Zen Health 58,32,Renewal Due,Renewals,P2,Existing customer contract ends within 48 days
+L0066,zara.smith@bright-logistics-28.example.com,Bright Logistics 28,24,Renewal Due,Renewals,P1,Existing customer contract ends within 6 days
+L0093,kabir.patel@bright-mobility-56.example.com,Bright Mobility 56,28,Renewal Due,Renewals,P1,Existing customer contract ends within 7 days
+L0121,omar.singh@nova-retail-97.example.com,Nova Retail 97,19,Renewal Due,Renewals,P1,Existing customer contract ends within 7 days
+L0138,hana.sharma@pioneer-logistics-62.example.com,Pioneer Logistics 62,16,Renewal Due,Renewals,P1,Existing customer contract ends within 8 days
+L0174,omar.rossi@bright-systems-74.example.com,Bright Systems 74,15,Renewal Due,Renewals,P1,Existing customer contract ends within 11 days
+L0212,lucas.silva@apex-studio-70.example.com,Apex Studio 70,18,Renewal Due,Renewals,P2,Existing customer contract ends within 40 days
